@@ -1,0 +1,155 @@
+.paint-hero {
+  height: 45vh;
+  background: url("/ppban.jpg") center / cover no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.paint-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.paint-hero .hero-content {
+  position: relative;
+  color: white;
+  text-align: center;
+  padding: 0 16px;
+}
+
+.intro-section,
+.paint-types,
+.finish-types,
+.textures,
+.mood-guide,
+.culture-guide,
+.room-guide,
+.vastu-guide,
+.budget,
+.brands,
+.palette,
+.ai-selector,
+.cta-section {
+  padding: 40px 20px;
+}
+
+.paint-grid,
+.finish-grid,
+.texture-grid,
+.mood-grid,
+.culture-grid,
+.room-grid,
+.budget-grid,
+.brand-grid,
+.vastu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.p-card,
+.f-card,
+.m-card,
+.c-card,
+.r-card,
+.bgt-card,
+.bd-card,
+.v-card {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px #00000015;
+}
+
+.tx-card {
+  background: #f8f8f8;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px #00000015;
+}
+
+.tx-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.palette-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.clr {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.ai-selector {
+  text-align: center;
+}
+
+#aiInput {
+  padding: 10px;
+  width: 260px;
+  max-width: 100%;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  outline: none;
+  margin-right: 8px;
+}
+
+.ai-selector button {
+  padding: 10px 20px;
+  border: none;
+  background: #3366ff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ai-selector button:hover {
+  opacity: 0.85;
+}
+
+#aiResult {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.cta-section {
+  text-align: center;
+  background: #eef5ff;
+  border-radius: 10px;
+  margin: 0 20px 40px;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: #3366ff;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 7px;
+  text-decoration: none;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.cta-btn:hover {
+  opacity: 0.85;
+}
+
+.culture-grid,
+.room-grid,
+.vastu-grid {
+  margin-bottom: 20px;
+}

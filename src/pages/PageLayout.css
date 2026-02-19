@@ -1,0 +1,26 @@
+.page-shell {
+  min-height: 60vh;
+  padding: 56px 20px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px;
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.page-content h1 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+}
+
+.page-content p {
+  margin: 0;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}

@@ -1,0 +1,139 @@
+:root {
+  --bg: #f5f2ee;
+  --card: #ffffff;
+  --text: #2f2f36;
+  --accent: #6f4e37;
+}
+[data-theme="dark"] {
+  --bg: #1f1f24;
+  --card: #2a2a33;
+  --text: #e3e3e8;
+  --accent: #d9b38c;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: var(--card);
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.logo-img {
+  height: 90px;
+  width: 150px;
+  display: block;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.main-nav {
+  margin-left: auto;
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.main-nav a,
+.dropbtn {
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text);
+  position: relative;
+  transition: background .2s;
+}
+
+.main-nav a:hover,
+.dropbtn:hover,
+.main-nav a:focus,
+.dropbtn:focus {
+  background: rgba(0,0,0,0.05);
+}
+
+.main-nav a.active {
+  background: rgba(0, 0, 0, 0.08);
+  font-weight: 600;
+}
+
+.cta {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--card);
+  min-width: 160px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  padding: 0.25rem 0;
+  z-index: 5;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+  display: block;
+}
+
+.theme-switch {
+  margin-left: 1rem;
+}
+
+.theme-switch label {
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: rgba(0,0,0,0.05);
+  font-size: 1rem;
+  display: inline-block;
+}
+
+/* Responsive fallback */
+@media (max-width: 900px) {
+  .main-nav {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+}
